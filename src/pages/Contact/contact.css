@@ -1,0 +1,35 @@
+.color{
+    color: #2C3E50;
+}
+
+.bg-btn{
+    background-color: #1ABC9C;
+}
+
+.star-contact::after{
+    width: 80px;
+    position: absolute;
+    display: block;
+    content: '';
+    height: 4px;
+    background-color: #2C3E50;
+    top: 40%;
+    right: 49%;
+    transform: translate(-50%,-50%);
+}
+
+.star-contact::before{
+    width: 80px;
+    position: absolute;
+    display: block;
+    content: '';
+    height: 4px;
+    background-color: #2C3E50;
+    top: 40%;
+    left: 55%;
+    transform: translate(-50%,-50%);
+}
+
+form .form-control:focus{
+    box-shadow: none ;
+}

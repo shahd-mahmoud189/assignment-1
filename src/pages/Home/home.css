@@ -1,0 +1,31 @@
+.home{
+    background-color: #1ABC9C;
+}
+
+.home-img{
+    width: 250px;
+}
+
+.star::after{
+    width: 80px;
+    position: absolute;
+    display: block;
+    content: '';
+    height: 4px;
+    background-color: white;
+    top: 40%;
+    left: 85px;
+    transform: translate(-50%,-50%);
+}
+
+.star::before{
+    width: 80px;
+    position: absolute;
+    display: block;
+    content: '';
+    height: 4px;
+    background-color: white;
+    top: 40%;
+    right: 5px;
+    transform: translate(-50%,-50%);
+}

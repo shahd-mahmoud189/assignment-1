@@ -1,0 +1,13 @@
+.layer{
+    background-color: #1ABC9C;
+    transition: 0.6s;
+    opacity: 0;
+}
+
+.item:hover .layer{
+    opacity: 0.9;
+}
+
+.item{
+    cursor: pointer;
+}

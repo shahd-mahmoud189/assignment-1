@@ -1,0 +1,27 @@
+.about{
+    background-color: #1ABC9C;
+}
+
+.star-about::after{
+    width: 80px;
+    position: absolute;
+    display: block;
+    content: '';
+    height: 4px;
+    background-color: white;
+    top: 40%;
+    right: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.star-about::before{
+    width: 80px;
+    position: absolute;
+    display: block;
+    content: '';
+    height: 4px;
+    background-color: white;
+    top: 40%;
+    left: 55%;
+    transform: translate(-50%,-50%);
+}
